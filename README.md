@@ -2,7 +2,7 @@
 
 **Agent engineer.** I use agents to 100x work — not just code.
 
-Code was the proving ground. The job is bigger: go-to-market, research, reach, content, operations — any workflow where an agent can take a task from intent to a verified outcome. I design the agents that do that work, and the systems that keep it accountable.
+Code was the proving ground. The job is bigger: go-to-market (GTM), research, reach, content, operations — any workflow where an agent can take a task from intent to a verified outcome. I design the agents that do that work, and the systems that keep it accountable.
 
 [Agentic OS Labs](https://www.agenticoslabs.dev/) · [Workflows](https://www.agenticoslabs.dev/#workflows) · [GitHub](https://github.com/agentic-os-labs) · [LinkedIn](https://www.linkedin.com/in/tom-sebastian-tom/) · [Email](mailto:tomsebastiantom@gmail.com)
 
